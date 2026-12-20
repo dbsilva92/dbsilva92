@@ -24,19 +24,3 @@ EUVC is a small team, and the aim is for it to punch well above its size. That m
 
 - [LinkedIn](https://www.linkedin.com/in/david-euvc/) (best route for speaking, interviews and media enquiries)
 - [eu.vc](https://www.eu.vc)
-
-### Activity
-
-Public activity only, refreshed weekly. Private work shows up as anonymous squares on my contribution graph, nothing more.
-
-<!--STATS:START-->
-| Last 12 months | Count |
-|---|---|
-| Commits | 1 |
-| Pull requests | 0 |
-| Code reviews | 0 |
-| Issues | 0 |
-| Private contributions | 21 |
-
-_Updated 2026-12-20_
-<!--STATS:END-->
