@@ -6,7 +6,7 @@ Founder and investor working across media and European technology. Half Portugue
 
 ### Before EUVC
 
-I started as an operator and became an angel LP, backing European early-stage funds and their breakout companies. That route, from building and running things to allocating capital behind other people who do, is why I care about both sides of the table.
+I started in engineering and consulting, spent time in government and at the World Health Organization, and co-founded Hack & Hustle, a fundraising advisory and venture building platform that later merged into EUVC. I'm also an LP in European early-stage funds, a World Economic Forum Global Shapers alumnus and a member of the Harvard Business Review Advisory Council.
 
 ### Now
 
