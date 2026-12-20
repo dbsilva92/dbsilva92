@@ -10,7 +10,7 @@ I started in engineering and consulting, spent time in government and at the Wor
 
 ### Now
 
-I'm building EUVC as a media and publishing business with the ambition to become a go-to platform for European technology. Our editorial content, podcasts and events explore the people, companies and capital shaping the ecosystem, and I co-host [The European VC](https://podcasts.apple.com/gb/podcast/the-european-vc/id1544598239) podcast. At Isomer I work with emerging European fund managers. TENET is a private capital office focused on long-duration stewardship and systematic allocation.
+I'm building EUVC as a media and publishing business with the ambition to become a go-to platform for European technology. Our editorial content, podcasts and events explore the people, companies and capital shaping the ecosystem, and I started [The European VC](https://podcasts.apple.com/gb/podcast/the-european-vc/id1544598239) podcast, which I hosted in its early years. At Isomer I work with emerging European fund managers. TENET is a private capital office focused on long-duration stewardship and systematic allocation.
 
 ### Leveraging AI
 
