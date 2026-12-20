@@ -18,6 +18,7 @@ else
           totalPullRequestContributions
           totalPullRequestReviewContributions
           totalIssueContributions
+          restrictedContributionsCount
         }
       }
     }')"
@@ -28,7 +29,8 @@ block="$(jq -r '.data.user.contributionsCollection |
   "| Commits | \(.totalCommitContributions) |\n" +
   "| Pull requests | \(.totalPullRequestContributions) |\n" +
   "| Code reviews | \(.totalPullRequestReviewContributions) |\n" +
-  "| Issues | \(.totalIssueContributions) |"' <<<"$data")"
+  "| Issues | \(.totalIssueContributions) |\n" +
+  "| Private contributions | \(.restrictedContributionsCount) |"' <<<"$data")"
 
 # Only numbers are allowed through, as a guard against anything unexpected.
 if grep -qE '[A-Za-z]{3,}' <<<"$(sed -n '3,$p' <<<"$block" | sed 's/^| [A-Za-z ]* |//')"; then
