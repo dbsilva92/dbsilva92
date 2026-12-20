@@ -36,6 +36,7 @@ Public activity only, refreshed weekly. Private work shows up as anonymous squar
 | Pull requests | 0 |
 | Code reviews | 0 |
 | Issues | 0 |
+| Private contributions | 21 |
 
 _Updated 2026-12-20_
 <!--STATS:END-->
