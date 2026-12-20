@@ -30,5 +30,12 @@ EUVC is a small team, and the aim is for it to punch well above its size. That m
 Public activity only, refreshed weekly. Private work shows up as anonymous squares on my contribution graph, nothing more.
 
 <!--STATS:START-->
-_Stats loading, first run is due soon._
+| Last 12 months | Count |
+|---|---|
+| Commits | 1 |
+| Pull requests | 0 |
+| Code reviews | 0 |
+| Issues | 0 |
+
+_Updated 2026-12-20_
 <!--STATS:END-->
